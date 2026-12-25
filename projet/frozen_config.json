@@ -1,0 +1,35 @@
+{
+  "seed": 42,
+  "categories": [
+    "comp.graphics",
+    "rec.sport.baseball",
+    "sci.med",
+    "sci.space"
+  ],
+  "remove": [
+    "headers",
+    "footers",
+    "quotes"
+  ],
+  "representation": {
+    "ngram": [
+      1,
+      1
+    ],
+    "max_features": 10000,
+    "min_df": 2
+  },
+  "hyper": {
+    "logreg/counts": 0.001,
+    "logreg/tfidf": 0.0001,
+    "mnb/counts": 0.3,
+    "mnb/tfidf": 0.03
+  },
+  "cv_F1": {
+    "logreg/counts": 0.8588405062174449,
+    "logreg/tfidf": 0.8948469749024376,
+    "mnb/counts": 0.8959736949381009,
+    "mnb/tfidf": 0.9033437098237224
+  },
+  "selected_model": "mnb/tfidf"
+}
