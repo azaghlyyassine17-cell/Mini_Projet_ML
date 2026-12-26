@@ -1,3 +1,35 @@
-Model,Accuracy,Precision,Recall,F1-score
-Multinomial Naive Bayes,0.9308855291576674,0.9313219969135744,0.9313568628263923,0.930874802624241
-Logistic Regression,0.8725701943844493,0.8782054327490613,0.8730098877858127,0.872991998181513
+Modèle,Représentation,params,F1 macro
+MNB,Count,{'alpha': 0.01},0.9222942262972775
+MNB,Count,{'alpha': 0.1},0.930874802624241
+MNB,Count,{'alpha': 0.5},0.9265108973200847
+MNB,Count,{'alpha': 1.0},0.9222882755200932
+MNB,Count,{'alpha': 2.0},0.9201186744290193
+LR,Count,"{'learning_rate': 0.01, 'lambda_reg': 0.0001}",0.8610649013258691
+LR,Count,"{'learning_rate': 0.01, 'lambda_reg': 0.001}",0.8610649013258691
+LR,Count,"{'learning_rate': 0.01, 'lambda_reg': 0.01}",0.8610649013258691
+LR,Count,"{'learning_rate': 0.1, 'lambda_reg': 0.0001}",0.8707273882567984
+LR,Count,"{'learning_rate': 0.1, 'lambda_reg': 0.001}",0.8708594429937254
+LR,Count,"{'learning_rate': 0.1, 'lambda_reg': 0.01}",0.8730279512416587
+LR,Count,"{'learning_rate': 0.5, 'lambda_reg': 0.0001}",0.8918089471764947
+LR,Count,"{'learning_rate': 0.5, 'lambda_reg': 0.001}",0.8939373738947024
+LR,Count,"{'learning_rate': 0.5, 'lambda_reg': 0.01}",0.8752472095293353
+LR,Count,"{'learning_rate': 1.0, 'lambda_reg': 0.0001}",0.892028172114009
+LR,Count,"{'learning_rate': 1.0, 'lambda_reg': 0.001}",0.8876172015867292
+LR,Count,"{'learning_rate': 1.0, 'lambda_reg': 0.01}",0.8752472095293353
+MNB,TF-IDF,{'alpha': 0.01},0.9057399499519251
+MNB,TF-IDF,{'alpha': 0.1},0.9137380041589854
+MNB,TF-IDF,{'alpha': 0.5},0.9286440098937212
+MNB,TF-IDF,{'alpha': 1.0},0.9264140396049667
+MNB,TF-IDF,{'alpha': 2.0},0.930742093400525
+LR,TF-IDF,"{'learning_rate': 0.01, 'lambda_reg': 0.0001}",0.9093817355236233
+LR,TF-IDF,"{'learning_rate': 0.01, 'lambda_reg': 0.001}",0.9093817355236233
+LR,TF-IDF,"{'learning_rate': 0.01, 'lambda_reg': 0.01}",0.9093817355236233
+LR,TF-IDF,"{'learning_rate': 0.1, 'lambda_reg': 0.0001}",0.9137070024875037
+LR,TF-IDF,"{'learning_rate': 0.1, 'lambda_reg': 0.001}",0.91582015061927
+LR,TF-IDF,"{'learning_rate': 0.1, 'lambda_reg': 0.01}",0.9180333047572905
+LR,TF-IDF,"{'learning_rate': 0.5, 'lambda_reg': 0.0001}",0.9134474237647722
+LR,TF-IDF,"{'learning_rate': 0.5, 'lambda_reg': 0.001}",0.9199320608582187
+LR,TF-IDF,"{'learning_rate': 0.5, 'lambda_reg': 0.01}",0.9091358446926054
+LR,TF-IDF,"{'learning_rate': 1.0, 'lambda_reg': 0.0001}",0.9069370763336281
+LR,TF-IDF,"{'learning_rate': 1.0, 'lambda_reg': 0.001}",0.9155000156833828
+LR,TF-IDF,"{'learning_rate': 1.0, 'lambda_reg': 0.01}",0.9025595982749253
